@@ -69,6 +69,13 @@ powershell -ExecutionPolicy Bypass -File .\build_smk.ps1
 
 Output: `dist/smd/SMK.exe` (all-in-one portable folder; package dir name stays `smd`).
 
+## Product brain (agents + future lanes)
+
+Purpose, free-vs-paid lanes, and mentor rules for future updates (phone / browser-local / paid cloud) live in:
+
+- [`agent-docs/PRODUCT_BRAIN.md`](agent-docs/PRODUCT_BRAIN.md) (pointer in this kit)
+- Shared durable copy: `LasHSHS/pc-troubleshooter` → `memories/cursor/smk-product-brain.md`
+
 ## Architecture
 
 ```mermaid

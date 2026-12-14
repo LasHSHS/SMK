@@ -6,9 +6,11 @@ alwaysApply: true
 # Agent docs: read before, update after
 
 Before making changes or answering questions about how SMK behaves, read
-`agent-docs/ARCHITECTURE.md` (module map, data flow, gotchas) and
-`agent-docs/DECISIONS.md` (why non-obvious choices were made). They exist so
-you don't have to re-derive the whole codebase from scratch every session.
+`agent-docs/PRODUCT_BRAIN.md` (purpose + future lanes – or the linked
+`pc-troubleshooter` smk-product-brain), `agent-docs/ARCHITECTURE.md`
+(module map, data flow, gotchas) and `agent-docs/DECISIONS.md` (why
+non-obvious choices were made). They exist so you don't have to re-derive
+the whole codebase or product purpose from scratch every session.
 
 These are navigation aids, not a spec - they can go stale. If a user
 question is about exact current behavior (especially anything touching data

@@ -11,6 +11,23 @@ relevant file/function instead of pasting code.
 
 ---
 
+### 2026-12-14 - Product lanes logged; free local vs paid convenience
+
+**What**: Durable product brain at
+`pc-troubleshooter/memories/cursor/smk-product-brain.md` and pointer
+`agent-docs/PRODUCT_BRAIN.md`. Lanes: A Windows desktop (primary), B
+macOS/Linux beta, C phone (maybe), D browser-on-user-hardware free (maybe),
+E paid server with email-when-ready and ~2 weeks retention then delete
+(maybe). Free path stays on the user’s machine; paid is optional
+convenience. Mentor questions before big pivots. Non-coder stack:
+Paper / Notion / Linear (Attio for agency sites, Cloudflare for DNS/later
+edge).
+
+**Why**: Las spends heavy time on SMK and wants less re-explaining across
+threads, visual intent when words fail, and a secretary/log so agents
+inherit decisions. Capturing lane intent now prevents agents from
+assuming “cloud by default” or rebuilding purpose from chat.
+
 ### 2026-08-04 - Never rename Desktop folders SMK did not create
 
 **What**: `is_smk_account_dir` / `is_smk_account_name` require ownership
