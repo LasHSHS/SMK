@@ -4,8 +4,8 @@ Thanks for wanting to help. SMK is maintained as a **Windows-first** app, and we
 
 ## High-value areas
 
-1. **Windows (this repo)** — bugs, reliability, performance, UX, docs.
-2. **macOS / Linux** — use the **isolated** beta repos (do not land platform
+1. **Windows (this repo)** – bugs, reliability, performance, UX, docs.
+2. **macOS / Linux** – use the **isolated** beta repos (do not land platform
    experiments here):
    - https://github.com/LasHSHS/SMK-macos
    - https://github.com/LasHSHS/SMK-linux  

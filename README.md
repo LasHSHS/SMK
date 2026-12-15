@@ -20,19 +20,19 @@ Process Snapchat Memories exports locally on your PC: extract bundled media, mer
 - This app processes files **locally on your machine** - no uploads, no telemetry.
 - **Offline-first:** memory processing needs no internet. The optional GPS map may load map tiles when you open File Checker.
 - **Bundled exports only:** link-only exports (JSON with download URLs but no media in the ZIP) are not supported.
-- Same-day **photos** are paired to JSON using **ZIP entry timestamps** Snapchat leaves on the files (videos use each file’s embedded capture time). Prefer processing from the original export ZIPs — copying/extracting in a way that resets file times can fall back to weaker ordering.
+- Same-day **photos** are paired to JSON using **ZIP entry timestamps** Snapchat leaves on the files (videos use each file’s embedded capture time). Prefer processing from the original export ZIPs – copying/extracting in a way that resets file times can fall back to weaker ordering.
 - Snapchat `My Eyes Only` content is not included in normal Memories export flow. Move content into Memories first if you need it included.
 
 ## Platform Support
 
 | Platform | Status | Repository |
 |----------|--------|------------|
-| **Windows 10/11 (64-bit)** | **Official** — built, tested, supported | **This repo** |
-| **macOS** | **Beta / untested** — separate project | [LasHSHS/SMK-macos](https://github.com/LasHSHS/SMK-macos) |
-| **Linux** | **Beta / untested** — separate project | [LasHSHS/SMK-linux](https://github.com/LasHSHS/SMK-linux) |
-| iOS / Android | Not planned | — |
+| **Windows 10/11 (64-bit)** | **Official** – built, tested, supported | **This repo** |
+| **macOS** | **Beta / untested** – separate project | [LasHSHS/SMK-macos](https://github.com/LasHSHS/SMK-macos) |
+| **Linux** | **Beta / untested** – separate project | [LasHSHS/SMK-linux](https://github.com/LasHSHS/SMK-linux) |
+| iOS / Android | Not planned | – |
 
-macOS and Linux live in **isolated repos** so experiments there cannot break Windows. Those builds are **not tested or confirmed** by the maintainer — only a starting point for contributors. Prefer this Windows release for real use.
+macOS and Linux live in **isolated repos** so experiments there cannot break Windows. Those builds are **not tested or confirmed** by the maintainer – only a starting point for contributors. Prefer this Windows release for real use.
 
 ## Contributing
 
@@ -45,13 +45,13 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Quick Start (User)
 
-**Official release — no extra software needed**
+**Official release – no extra software needed**
 
 1. Download the installer or portable ZIP from [Releases](https://github.com/LasHSHS/SMK/releases).
 2. Open **Snapchat Memories Keeper** (`SMK.exe`).
 3. Request your Snapchat data export (Memories + JSON). Steps are also in the app Guide / Help.
 4. Select the export ZIP (or folder with all ZIP parts).
-5. Click Start — processing runs locally on your PC.
+5. Click Start – processing runs locally on your PC.
 
 No Python, pip, ffmpeg, or other tools required in the official Windows build.
 
